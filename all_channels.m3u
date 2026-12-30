@@ -71,6 +71,8 @@ https://v2.catcast.tv/content/48591/index.m3u8?token=dfd1804c5fe467d0c8e8589cd61
 ############   Catcast-Film-tv   #############
 #EXTINF:-1 group-title="Catcast-Film-tv",kino-1
 https://kino-1.catcast.tv/content/38617/index.m3u8?token=be7f48d1e332e5986bc84d556511bcb3
+#EXTINF:-1 group-title="Catcast-Film-tv",Strax-TV
+https://s.catcast.tv/content/34816/index.m3u8?token=f1bcf09e812b916547beb4b5175a00e3
 #EXTINF:-1 group-title="Catcast-Film-tv",Fenix SSSR
 https://v2.catcast.tv/content/40102/index.m3u8?token=23760621cfc91ade53c488b34835b4b9
 #EXTINF:-1 group-title="Catcast-Film-tv",Detektiv-TV
