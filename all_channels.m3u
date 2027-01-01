@@ -61,36 +61,36 @@ https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
 
 ############   azeri-muzik   #############
 #EXTINF:-1 group-title="azeri-muzik",kanal-65
-https://v2.catcast.tv/content/47437/index.m3u8?token=cdc6c20d3f14fb0caace2df46bf7133f
+https://v2.catcast.tv/content/47437/index.m3u8?token=a706627e261dd69708871a113696bd01
 #EXTINF:-1 group-title="azeri-muzik",now-music
-https://v2.catcast.tv/content/48694/index.m3u8?token=994b8b89d0a155b340f2a690b68e674a
+https://v2.catcast.tv/content/48694/index.m3u8?token=e0f4952a84b3dfab41488b0cb498a0df
 #EXTINF:-1 group-title="azeri-muzik",rihatmusic
-https://v2.catcast.tv/content/48076/index.m3u8?token=df317f44986f3303c19999b9a5537228
+https://v2.catcast.tv/content/48076/index.m3u8?token=e366493ec04119f1a91841261ea3497f
 #EXTINF:-1 group-title="azeri-muzik",turkuzplay1
-https://v2.catcast.tv/content/48591/index.m3u8?token=7b01b1180c5619cce1dcb198efe3b1fd
+https://v2.catcast.tv/content/48591/index.m3u8?token=7fbe0b7c4c64bac71ce41c44a4e12ba0
 ############   Catcast-Film-tv   #############
 #EXTINF:-1 group-title="Catcast-Film-tv",kino-1
-https://kino-1.catcast.tv/content/38617/index.m3u8?token=996da73b90e34b4abe952d87e982413b
+https://kino-1.catcast.tv/content/38617/index.m3u8?token=a012d8b7063f1e2041c8b3b2be7fdb7d
 #EXTINF:-1 group-title="Catcast-Film-tv",Strax-TV
-https://s.catcast.tv/content/34816/index.m3u8?token=6dfa2d3f410a8c9e69943a93329936de
+https://s.catcast.tv/content/34816/index.m3u8?token=258ad8558a58517750ba9f8ebbfde3ab
 #EXTINF:-1 group-title="Catcast-Film-tv",Fenix SSSR
-https://v2.catcast.tv/content/40102/index.m3u8?token=a96748b58a6236f3fa98fb969bffad59
+https://v2.catcast.tv/content/40102/index.m3u8?token=3e95e52e19f2bc65f238750b08d8af5c
 #EXTINF:-1 group-title="Catcast-Film-tv",Action-TV
-https://v2.catcast.tv/content/36517/index.m3u8?token=d8f638f6354d6f01c5972b9d44881435
+https://v2.catcast.tv/content/36517/index.m3u8?token=7ac8c143d9825c9c99f32e6d538d8ca3
 #EXTINF:-1 group-title="Catcast-Film-tv",Komedi-az-TV
-https://v2.catcast.tv/content/50370/index.m3u8?token=d483fbafdc03a5596e1a8d21571bae18
+https://v2.catcast.tv/content/50370/index.m3u8?token=78bd40c08ffaab4911490170fdd37821
 #EXTINF:-1 group-title="Catcast-Film-tv",PlayerCinema-TV
-https://v2.catcast.tv/content/50372/index.m3u8?token=bfd26043cb62e4b94a6b89230c067322
+https://v2.catcast.tv/content/50372/index.m3u8?token=1fa43df36a69092445e1211f5f0e4307
 #EXTINF:-1 group-title="Catcast-Film-tv",PlayerFilmAzerbaycan-TV
-https://v2.catcast.tv/content/50472/index.m3u8?token=c4a60141a37a4f70f82e94f1a70dd775
+https://v2.catcast.tv/content/50472/index.m3u8?token=514cdd302241dd9f7b1a3f5d85af8fe0
 #EXTINF:-1 group-title="Catcast-Film-tv",Azeri-Retro filmler
-https://v2.catcast.tv/content/50852/index.m3u8?token=8bb23f85591591197c4ffd80a117a4b6
+https://v2.catcast.tv/content/50852/index.m3u8?token=9a37ad769ba5ec0d44c78f959d0da32a
 #EXTINF:-1 group-title="Catcast-Film-tv",playercinema-hind_filmleri-2
-https://v2.catcast.tv/content/50892/index.m3u8?token=e36c8353f0ce800c71a09d05cf730cf5
+https://v2.catcast.tv/content/50892/index.m3u8?token=2bcc8b8e6378bd8279ea398f2e06ca74
 #EXTINF:-1 group-title="Catcast-Film-tv",playercinema-hind_filmleri-5
-https://v2.catcast.tv/content/50895/index.m3u8?token=740b0f81e4b8785e49381cbb9353ee83
+https://v2.catcast.tv/content/50895/index.m3u8?token=beb5449d8033a70e2cc00c821dc05712
 #EXTINF:-1 group-title="Catcast-Film-tv",playercinema-premium-5
-https://v2.catcast.tv/content/50961/index.m3u8?token=bad1039218c51f94534952f97e06195c
+https://v2.catcast.tv/content/50961/index.m3u8?token=d2e475152c61e06bd901848f2074625f
 # Generated automatically by build_m3u.py  http://epg.one/epg2.xml.gz
 
 # ===== AZERBAIJAN =====
